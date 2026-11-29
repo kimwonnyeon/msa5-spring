@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="org.msa.msa5spring.mapper.SalaryMapper">
+    <resultMap id="SalaryResultMap" type="org.msa.msa5spring.entity.Salary">
+        <id column="sal_id" property="salId" />
+        <result column="emp_id" property="empId" />
+        <result column="salary" property="salary" />
+        <result column="start_at" property="startAt" />
+        <result column="end_at" property="endAt" />
+        <result column="created_at" property="createdAt" />
+        <result column="updated_at" property="updatedAt" />
+        <result column="deleted_at" property="deletedAt" />
+    </resultMap>
+</mapper>
